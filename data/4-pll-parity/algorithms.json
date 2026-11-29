@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "4-pll-parity-01",
+      "name": "OPP Parity",
+      "size": 4,
+      "min_slices": 6,
+      "solution": "2R2 U2 2R2 Uw2 2R2 Uw2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "2R2 U2 2R2 Uw2 2R2 Uw2"
+    },
+    {
+      "id": "4-pll-parity-02",
+      "name": "Adj Parity",
+      "size": 4,
+      "min_slices": 14,
+      "solution": "R' U R U' 2R2 U2 2R2 Uw2 2R2 Uw2 U' R' U' R",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "R' U R U' 2R2 U2' 2R2 Uw2' 2R2 Uw2' U' R' U' R"
+    }
+  ]
+}

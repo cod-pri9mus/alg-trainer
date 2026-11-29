@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "3-f2l-01",
+      "name": "F2L 1",
+      "size": 3,
+      "min_slices": 4,
+      "solution": "U R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U R U' R'"
+    },
+    {
+      "id": "3-f2l-02",
+      "name": "F2L 2",
+      "size": 3,
+      "min_slices": 4,
+      "solution": "F R' F' R",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "F R' F' R"
+    },
+    {
+      "id": "3-f2l-03",
+      "name": "F2L 3",
+      "size": 3,
+      "min_slices": 3,
+      "solution": "F' U' F",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "F' U' F"
+    },
+    {
+      "id": "3-f2l-04",
+      "name": "F2L 4",
+      "size": 3,
+      "min_slices": 3,
+      "solution": "R U R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R U R'"
+    },
+    {
+      "id": "3-f2l-05",
+      "name": "F2L 5",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' R U R' U2 R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U' R U R' U2 R U' R'"
+    },
+    {
+      "id": "3-f2l-06",
+      "name": "F2L 6",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' r U' R' U R U r'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U' r U' R' U R U r'"
+    },
+    {
+      "id": "3-f2l-07",
+      "name": "F2L 7",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' R U2 R' U' R U2 R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U' R U2 R' U' R U2 R'"
+    },
+    {
+      "id": "3-f2l-08",
+      "name": "F2L 8",
+      "size": 3,
+      "min_slices": 7,
+      "solution": "r' U2 R2 U R2 U r",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "r' U2 R2 U R2 U r"
+    },
+    {
+      "id": "3-f2l-09",
+      "name": "F2L 9",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' R U' R' U F' U' F",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U' R U' R' U F' U' F"
+    },
+    {
+      "id": "3-f2l-10",
+      "name": "F2L 10",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' R U R' U R U R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U' R U R' U R U R'"
+    },
+    {
+      "id": "3-f2l-11",
+      "name": "F2L 11",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' R U2 R' U F' U' F",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U' R U2 R' U F' U' F"
+    },
+    {
+      "id": "3-f2l-12",
+      "name": "F2L 12",
+      "size": 3,
+      "min_slices": 11,
+      "solution": "R U' R' U R U' R' U2 R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R U' R' U R U' R' U2 R U' R'"
+    },
+    {
+      "id": "3-f2l-13",
+      "name": "F2L 13",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U F' U F U' F' U' F",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "y' U R' U R U' R' U' R"
+    },
+    {
+      "id": "3-f2l-14",
+      "name": "F2L 14",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' R U' R' U R U R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U' R U' R' U R U R'"
+    },
+    {
+      "id": "3-f2l-15",
+      "name": "F2L 15",
+      "size": 3,
+      "min_slices": 7,
+      "solution": "M U r U' r' U' M'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "M U r U' r' U' M'"
+    },
+    {
+      "id": "3-f2l-16",
+      "name": "F2L 16",
+      "size": 3,
+      "min_slices": 7,
+      "solution": "R U' R' U2 F' U' F",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R U' R' U2 F' U' F"
+    },
+    {
+      "id": "3-f2l-17",
+      "name": "F2L 17",
+      "size": 3,
+      "min_slices": 7,
+      "solution": "R U2 R' U' R U R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R U2 R' U' R U R'"
+    },
+    {
+      "id": "3-f2l-18",
+      "name": "F2L 18",
+      "size": 3,
+      "min_slices": 7,
+      "solution": "F' U2 F U F' U' F",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "y' R' U2 R U R' U' R"
+    },
+    {
+      "id": "3-f2l-19",
+      "name": "F2L 19",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U R U2 R' U R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U R U2 R' U R U' R'"
+    },
+    {
+      "id": "3-f2l-20",
+      "name": "F2L 20",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' F' U2 F U' F' U F",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "y' U' R' U2 R U' R' U R"
+    },
+    {
+      "id": "3-f2l-21",
+      "name": "F2L 21",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U2 R U R' U R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U2 R U R' U R U' R'"
+    },
+    {
+      "id": "3-f2l-22",
+      "name": "F2L 22",
+      "size": 3,
+      "min_slices": 7,
+      "solution": "r U' r' U2 r U r'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "r U' r' U2 r U r'"
+    },
+    {
+      "id": "3-f2l-23",
+      "name": "F2L 23",
+      "size": 3,
+      "min_slices": 12,
+      "solution": "U R U' R' U' R U' R' U R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U R U' R' U' R U' R' U R U' R'"
+    },
+    {
+      "id": "3-f2l-24",
+      "name": "F2L 24",
+      "size": 3,
+      "min_slices": 9,
+      "solution": "F U R U' R' F' R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "F U R U' R' F' R U' R'"
+    },
+    {
+      "id": "3-f2l-25",
+      "name": "F2L 25",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' R' F R F' R U R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U' R' F R F' R U R'"
+    },
+    {
+      "id": "3-f2l-26",
+      "name": "F2L 26",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U R U' R' F R' F' R",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U R U' R' F R' F' R"
+    },
+    {
+      "id": "3-f2l-27",
+      "name": "F2L 27",
+      "size": 3,
+      "min_slices": 7,
+      "solution": "R U' R' U R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R U' R' U R U' R'"
+    },
+    {
+      "id": "3-f2l-28",
+      "name": "F2L 28",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "R U R' U' F R' F' R",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R U R' U' F R' F' R"
+    },
+    {
+      "id": "3-f2l-29",
+      "name": "F2L 29",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "R' F R F' U R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R' F R F' U R U' R'"
+    },
+    {
+      "id": "3-f2l-30",
+      "name": "F2L 30",
+      "size": 3,
+      "min_slices": 7,
+      "solution": "R U R' U' R U R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R U R' U' R U R'"
+    },
+    {
+      "id": "3-f2l-31",
+      "name": "F2L 31",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' R' F R F' R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U' R' F R F' R U' R'"
+    },
+    {
+      "id": "3-f2l-32",
+      "name": "F2L 32",
+      "size": 3,
+      "min_slices": 12,
+      "solution": "U R U' R' U R U' R' U R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U R U' R' U R U' R' U R U' R'"
+    },
+    {
+      "id": "3-f2l-33",
+      "name": "F2L 33",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' R U' R' U2 R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U' R U' R' U2 R U' R'"
+    },
+    {
+      "id": "3-f2l-34",
+      "name": "F2L 34",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U R U R' U2 R U R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U R U R' U2 R U R'"
+    },
+    {
+      "id": "3-f2l-35",
+      "name": "F2L 35",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U' R U R' U F' U' F",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U' R U R' U F' U' F"
+    },
+    {
+      "id": "3-f2l-36",
+      "name": "F2L 36",
+      "size": 3,
+      "min_slices": 8,
+      "solution": "U F' U' F U' R U R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "U F' U' F U' R U R'"
+    },
+    {
+      "id": "3-f2l-37",
+      "name": "F2L 37",
+      "size": 3,
+      "min_slices": 9,
+      "solution": "R2 U2 F R2 F' U2 R' U R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R2 U2 F R2 F' U2 R' U R'"
+    },
+    {
+      "id": "3-f2l-38",
+      "name": "F2L 38",
+      "size": 3,
+      "min_slices": 11,
+      "solution": "R U' R' U' R U R' U2 R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R U' R' U' R U R' U2 R U' R'"
+    },
+    {
+      "id": "3-f2l-39",
+      "name": "F2L 39",
+      "size": 3,
+      "min_slices": 11,
+      "solution": "R U' R' U R U2 R' U R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R U' R' U R U2 R' U R U' R'"
+    },
+    {
+      "id": "3-f2l-40",
+      "name": "F2L 40",
+      "size": 3,
+      "min_slices": 10,
+      "solution": "r U' r' U2 r U r' R U R'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "r U' r' U2 r U r' R U R'"
+    },
+    {
+      "id": "3-f2l-41",
+      "name": "F2L 41",
+      "size": 3,
+      "min_slices": 10,
+      "solution": "R U' R' r U' r' U2 r U r'",
+      "source": "https://speedcubedb.com/a/3x3/F2L",
+      "verified": true,
+      "source_notation": "R U' R' r U' r' U2 r U r'"
+    }
+  ]
+}

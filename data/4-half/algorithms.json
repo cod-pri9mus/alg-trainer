@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "4-half-01",
+      "name": "Half Centers 1",
+      "size": 4,
+      "min_slices": 5,
+      "solution": "Rw2 U2 Rw' U2 Rw",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    },
+    {
+      "id": "4-half-02",
+      "name": "Half Centers 2",
+      "size": 4,
+      "min_slices": 5,
+      "solution": "Rw U Rw' U Rw2",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    },
+    {
+      "id": "4-half-03",
+      "name": "Half Centers 3",
+      "size": 4,
+      "min_slices": 5,
+      "solution": "Rw U2 Rw2 U' Rw2",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    },
+    {
+      "id": "4-half-04",
+      "name": "Half Centers 4",
+      "size": 4,
+      "min_slices": 5,
+      "solution": "Rw2 U' Rw2 U' Rw2",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    },
+    {
+      "id": "4-half-05",
+      "name": "Half Centers 5",
+      "size": 4,
+      "min_slices": 7,
+      "solution": "Rw U' Rw U Rw' U2 Rw2",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    },
+    {
+      "id": "4-half-06",
+      "name": "Half Centers 6",
+      "size": 4,
+      "min_slices": 7,
+      "solution": "Rw2 U' Rw U' Rw U2 Rw2",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    },
+    {
+      "id": "4-half-07",
+      "name": "Half Centers 7",
+      "size": 4,
+      "min_slices": 7,
+      "solution": "Rw U' Rw' U' Rw' U2 Rw'",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    },
+    {
+      "id": "4-half-08",
+      "name": "Half Centers 8",
+      "size": 4,
+      "min_slices": 7,
+      "solution": "Rw' U Rw2 U Rw' U2 Rw2",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    },
+    {
+      "id": "4-half-09",
+      "name": "Half Centers 9",
+      "size": 4,
+      "min_slices": 9,
+      "solution": "Rw' U2 Rw' U' Rw2 U' Rw U Rw'",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    },
+    {
+      "id": "4-half-10",
+      "name": "Half Centers 10",
+      "size": 4,
+      "min_slices": 9,
+      "solution": "Rw2 U Rw' U Rw2 U' Rw2 U Rw'",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    },
+    {
+      "id": "4-half-11",
+      "name": "Half Centers 11",
+      "size": 4,
+      "min_slices": 9,
+      "solution": "Rw' U' Rw2 U Rw U' Rw2 U' Rw'",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    },
+    {
+      "id": "4-half-12",
+      "name": "Half Centers 12",
+      "size": 4,
+      "min_slices": 9,
+      "solution": "Rw2 U' Rw U Rw2 U2 Rw' U Rw'",
+      "source": null,
+      "verified": true,
+      "group": "Half Centers"
+    }
+  ]
+}

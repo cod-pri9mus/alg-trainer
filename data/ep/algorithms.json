@@ -1,0 +1,609 @@
+{
+  "version": 1,
+  "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+  "cases": [
+    {
+      "id": "ep-scdb-10789",
+      "name": "Adj / Adj",
+      "min_slices": 4,
+      "base_setup": "(-2,0) / (-1,2) / (1,1) / (0,-3) / (2,0)",
+      "solution": "(-2,0) / (0,3) / (-1,-1) / (1,-2) / (2,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "-2,0 / 0,3 / -1,-1 / 1,-2 / 2,0",
+        "1,0 / 3,0 / -1,-1 / -2,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10783",
+      "name": "Opp / Opp",
+      "min_slices": 4,
+      "base_setup": "(1,0) / (5,-1) / (-5,1) / (-1,0)",
+      "solution": "(1,0) / (-1,-1) / (-5,1) / (-1,-1) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / -1,-1 / -5,1 / -1,-1 / 0,1",
+        "1,0 / 5,-1 / -5,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10806",
+      "name": "H / H",
+      "min_slices": 5,
+      "base_setup": "(1,-1) / (3,-3) / (-3,3) / (-1,1) / (3,-3) / (-3,3) /",
+      "solution": "(1,0) / (5,-1) / (-2,-2) / (-1,-1) / (-2,4) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 5,-1 / -2,-2 / -1,-1 / -2,4 / -1,0",
+        "/ 3,-3 / -3,3 / 1,-1 / 3,-3 / -3,3 / -1,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10796",
+      "name": "Ua / Ua",
+      "min_slices": 5,
+      "base_setup": "(1,0) / (5,-1) / (-3,0) / (1,1) / (-3,0) / (-1,0)",
+      "solution": "(1,0) / (3,0) / (-1,-1) / (3,0) / (-5,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 3,0 / -1,-1 / 3,0 / -5,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10803",
+      "name": "Ub / Ub",
+      "min_slices": 5,
+      "base_setup": "(1,0) / (2,-1) / (1,1) / (2,-1) / (-5,1) / (-1,0)",
+      "solution": "(1,0) / (5,-1) / (-2,1) / (-1,-1) / (-2,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 5,-1 / -2,1 / -1,-1 / -2,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10807",
+      "name": "H / Solved",
+      "min_slices": 6,
+      "base_setup": "(1,0) / (3,-3) / (3,-3) / (0,-1) / (-3,3) / (-3,3) /",
+      "solution": "/ (3,-3) / (3,-3) / (0,1) / (-3,3) / (-3,3) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "/ 3,-3 / 3,-3 / 0,1 / -3,3 / -3,3 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16266",
+      "name": "O+ / Opp",
+      "min_slices": 6,
+      "base_setup": "(0,-1) / (1,1) / (3,0) / (-1,-1) / (3,0) / (1,1) / (-1,0)",
+      "solution": "(1,0) / (-1,-1) / (-3,0) / (1,1) / (-3,0) / (-1,-1) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0/-1,-1/-3,0/1,1/-3,0/-1,-1/0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16271",
+      "name": "O- / Opp",
+      "min_slices": 6,
+      "base_setup": "(0,-1) / (1,1) / (-3,0) / (-1,-1) / (-3,0) / (1,1) / (-1,0)",
+      "solution": "(1,0) / (-1,-1) / (3,0) / (1,1) / (3,0) / (-1,-1) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0/-1,-1/3,0/1,1/3,0/-1,-1/0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16113",
+      "name": "Opp / O+",
+      "min_slices": 6,
+      "base_setup": "(0,-1) / (1,1) / (-1,2) / (1,1) / (-1,2) / (1,1) / (-1,0)",
+      "solution": "(1,0) / (-1,-1) / (1,-2) / (-1,-1) / (1,-2) / (-1,-1) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / -1,-1 / 1,-2 / -1,-1 / 1,-2 / -1,-1 / 0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16114",
+      "name": "Opp / O-",
+      "min_slices": 6,
+      "base_setup": "(0,-1) / (1,1) / (-1,-4) / (1,1) / (-1,-4) / (1,1) / (-1,0)",
+      "solution": "(1,0) / (-1,-1) / (1,4) / (-1,-1) / (1,4) / (-1,-1) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / -1,-1 / 1,4 / -1,-1 / 1,4 / -1,-1 / 0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10819",
+      "name": "Solved / H",
+      "min_slices": 6,
+      "base_setup": "(0,-1) / (3,-3) / (3,-3) / (1,0) / (-3,3) / (-3,3) /",
+      "solution": "/ (3,-3) / (3,-3) / (-1,0) / (-3,3) / (-3,3) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "/ 3,-3 / 3,-3 / -1,0 / -3,3 / -3,3 / 0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10818",
+      "name": "Solved / Z",
+      "min_slices": 6,
+      "base_setup": "(1,0) / (-1,-1) / (0,3) / (1,1) / (0,-3) / (-1,-1) / (0,1)",
+      "solution": "(0,-1) / (1,1) / (0,3) / (-1,-1) / (0,-3) / (1,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "0,-1 / 1,1 / 0,3 / -1,-1 / 0,-3 / 1,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10812",
+      "name": "Z / Solved",
+      "min_slices": 6,
+      "base_setup": "(0,-1) / (1,1) / (-3,0) / (-1,-1) / (3,0) / (1,1) / (-1,0)",
+      "solution": "(1,0) / (-1,-1) / (-3,0) / (1,1) / (3,0) / (-1,-1) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / -1,-1 / -3,0 / 1,1 / 3,0 / -1,-1 / 0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10810",
+      "name": "Z / Z",
+      "min_slices": 6,
+      "base_setup": "(1,0) / (2,-1) / (1,1) / (-4,2) / (1,1) / (0,-3) / (2,0)",
+      "solution": "(-2,0) / (0,3) / (-1,-1) / (4,-2) / (-1,-1) / (-2,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "-2,0 / 0,3 / -1,-1 / 4,-2 / -1,-1 / -2,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16118",
+      "name": "Adj / W",
+      "min_slices": 7,
+      "base_setup": "(1,0) / (0,3) / (-1,-1) / (0,3) / (0,-3) / (1,1) / (0,-3) / (-1,0)",
+      "solution": "(1,0) / (0,3) / (-1,-1) / (0,3) / (0,-3) / (1,1) / (0,-3) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 0,3 / -1,-1 / 0,3 / 0,-3 / 1,1 / 0,-3/ -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16267",
+      "name": "O+ / O+",
+      "min_slices": 7,
+      "base_setup": "(1,0) / (0,3) / (-1,-1) / (4,-2) / (-1,-1) / (3,0) / (-5,1) / (-1,0)",
+      "solution": "(1,0) / (5,-1) / (-3,0) / (1,1) / (-4,2) / (1,1) / (0,-3) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0/5,-1/-3,0/1,1/-4,2/1,1/0,-3/-1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16273",
+      "name": "O- / O-",
+      "min_slices": 7,
+      "base_setup": "(1,0) / (5,-1) / (-3,0) / (1,1) / (-4,2) / (1,1) / (0,-3) / (-1,0)",
+      "solution": "(1,0) / (0,3) / (-1,-1) / (4,-2) / (-1,-1) / (3,0) / (-5,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0/0,3/-1,-1/4,-2/-1,-1/3,0/-5,1/-1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10797",
+      "name": "Ua / Ub",
+      "min_slices": 7,
+      "base_setup": "(1,0) / (-1,2) / (1,1) / (0,-3) / (-3,0) / (5,-1) / (-5,1) / (-1,0)",
+      "solution": "(1,0) / (5,-1) / (-5,1) / (3,0) / (0,3) / (-1,-1) / (1,-2) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 5,-1 / -5,1 / 3,0 / 0,3 / -1,-1 / 1,-2 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16129",
+      "name": "W / Adj",
+      "min_slices": 7,
+      "base_setup": "(1,0) / (2,-1) / (1,1) / (2,-1) / (-2,1) / (-1,-1) / (-2,1) / (-1,0)",
+      "solution": "(1,0) / (2,-1) / (1,1) / (2,-1) / (-2,1) / (-1,-1) / (-2,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 2,-1 / 1,1 / 2,-1 / -2,1 / -1,-1 / -2,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16133",
+      "name": "W / W",
+      "min_slices": 7,
+      "base_setup": "(1,0) / (2,-4) / (1,1) / (0,3) / (-1,-1) / (3,0) / (-5,1) / (-1,0)",
+      "solution": "(1,0) / (5,-1) / (-3,0) / (1,1) / (0,-3) / (-1,-1) / (-2,4) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 5,-1 / -3,0 / 1,1 / 0,-3 / -1,-1 / -2,4 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16128",
+      "name": "Z / H",
+      "min_slices": 7,
+      "base_setup": "(1,0) / (3,3) / (-3,0) / (-4,2) / (3,-3) / (-2,1) / (-3,-3) / (-1,0)",
+      "solution": "(1,0) / (3,3) / (2,-1) / (-3,3) / (4,-2) / (3,0) / (-3,-3) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 3,3 / 2,-1 / -3,3 / 4,-2 / 3,0 / -3,-3 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16116",
+      "name": "Adj / O+",
+      "min_slices": 8,
+      "base_setup": "(0,-1) / (-3,-3) / (1,-2) / (-1,2) / (4,1) / (-1,2) / (3,0) / (-3,0) / (0,1)",
+      "solution": "(0,-1) / (3,0) / (-3,0) / (1,-2) / (-4,-1) / (1,-2) / (-1,2) / (3,3) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "0,-1 / 3,0 / -3,0 / 1,-2 / -4,-1 / 1,-2 / -1,2 / 3,3 / 0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16117",
+      "name": "Adj / O-",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (3,3) / (-1,2) / (1,-2) / (-4,-1) / (1,-2) / (-3,0) / (3,0) / (-1,0)",
+      "solution": "(1,0) / (-3,0) / (3,0) / (-1,2) / (4,1) / (-1,2) / (1,-2) / (-3,-3) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / -3,0 / 3,0 / -1,2 / 4,1 / -1,2 / 1,-2 / -3,-3 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10790",
+      "name": "Adj / Opp",
+      "min_slices": 8,
+      "base_setup": "(-5,0) / (0,-1) / (-3,0) / (-1,0) / (6,0) / (0,1) / (3,0) / (1,0) / (-1,0)",
+      "solution": "(1,0) / (-1,0) / (-3,0) / (0,-1) / (6,0) / (1,0) / (3,0) / (0,1) / (5,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / -1,0 / -3,0 / 0,-1 / 6,0 / 1,0 / 3,0 / 0,1 / 5,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16119",
+      "name": "H / Ua",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (0,3) / (-4,-1) / (1,4) / (5,-1) / (1,4) / (-4,-1) / (0,3) / (0,1)",
+      "solution": "(0,-1) / (0,-3) / (4,1) / (-1,-4) / (-5,1) / (-1,-4) / (4,1) / (0,-3) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "0,-1 / 0,-3 / 4,1 / -1,-4 / -5,1 / -1,-4 / 4,1 / 0,-3 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16120",
+      "name": "H / Ub",
+      "min_slices": 8,
+      "base_setup": "(0,-1) / (0,-3) / (4,1) / (-1,-4) / (-5,1) / (-1,-4) / (4,1) / (0,-3) / (-1,0)",
+      "solution": "(1,0) / (0,3) / (-4,-1) / (1,4) / (5,-1) / (1,4) / (-4,-1) / (0,3) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 0,3 / -4,-1 / 1,4 / 5,-1 / 1,4 / -4,-1 / 0,3 / 0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16121",
+      "name": "H / Z",
+      "min_slices": 8,
+      "base_setup": "(0,-1) / (3,-3) / (1,1) / (-3,3) / (0,-3) / (-1,-1) / (0,-3) / (1,1) / (-1,0)",
+      "solution": "(1,0) / (-1,-1) / (0,3) / (1,1) / (0,3) / (3,-3) / (-1,-1) / (-3,3) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / -1,-1 / 0,3 / 1,1 / 0,3 / 3,-3 / -1,-1 / -3,3 / 0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16268",
+      "name": "O+ / O-",
+      "min_slices": 8,
+      "base_setup": "(0,-1) / (1,1) / (-1,-4) / (1,1) / (3,3) / (-1,-1) / (3,0) / (1,1) / (-1,0)",
+      "solution": "(1,0) / (-1,-1) / (-3,0) / (1,1) / (-3,-3) / (-1,-1) / (1,4) / (-1,-1) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0/-1,-1/-3,0/1,1/-3,-3/-1,-1/1,4/-1,-1/0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16269",
+      "name": "O+ / W",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (2,-1) / (4,1) / (-3,3) / (0,-3) / (-1,-4) / (0,-3) / (-2,4) / (-1,0)",
+      "solution": "(1,0) / (2,-4) / (0,3) / (1,4) / (0,3) / (3,-3) / (-4,-1) / (-2,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 2,-4 / 0,3 / 1,4 / 0,3 / 3,-3 / -4,-1 / -2,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16272",
+      "name": "O- / O+",
+      "min_slices": 8,
+      "base_setup": "(0,-1) / (1,1) / (-1,2) / (1,1) / (-3,-3) / (-1,-1) / (-3,0) / (1,1) / (-1,0)",
+      "solution": "(1,0) / (-1,-1) / (3,0) / (1,1) / (3,3) / (-1,-1) / (1,-2) / (-1,-1) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0/-1,-1/3,0/1,1/3,3/-1,-1/1,-2/-1,-1/0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10784",
+      "name": "Opp / Adj",
+      "min_slices": 8,
+      "base_setup": "(0,-1) / (0,-3) / (0,3) / (0,-3) / (1,1) / (-1,2) / (0,-3) / (0,3) / (0,1)",
+      "solution": "(0,-1) / (0,-3) / (0,3) / (1,-2) / (-1,-1) / (0,3) / (0,-3) / (0,3) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "0,-1 / 0,-3 / 0,3 / 1,-2 / -1,-1 / 0,3 / 0,-3 / 0,3 / 0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16115",
+      "name": "Opp / W",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (5,-1) / (0,-3) / (4,1) / (0,3) / (-3,0) / (5,-1) / (1,-2) / (-1,0)",
+      "solution": "(1,0) / (-1,2) / (-5,1) / (3,0) / (0,-3) / (-4,-1) / (0,3) / (-5,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0/-1,2/-5,1/3,0/0,-3/-4,-1/0,3/-5,1/-1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10816",
+      "name": "Solved / Ua",
+      "min_slices": 8,
+      "base_setup": "/ (0,-3) / (0,-1) / (3,0) / (0,1) / (0,3) / (0,-1) / (-3,0) / (0,1)",
+      "solution": "(0,-1) / (3,0) / (0,1) / (0,-3) / (0,-1) / (-3,0) / (0,1) / (0,3) /",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "0,-1 / 3,0 / 0,1 / 0,-3 / 0,-1 / -3,0 / 0,1 / 0,3 /"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10817",
+      "name": "Solved / Ub",
+      "min_slices": 8,
+      "base_setup": "(0,-1) / (3,0) / (0,1) / (0,-3) / (0,-1) / (-3,0) / (0,1) / (0,3) /",
+      "solution": "/ (0,-3) / (0,-1) / (3,0) / (0,1) / (0,3) / (0,-1) / (-3,0) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "/ 0,-3 / 0,-1 / 3,0 / 0,1 / 0,3 / 0,-1 / -3,0 / 0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16123",
+      "name": "Ua / H",
+      "min_slices": 8,
+      "base_setup": "(0,-1) / (-3,0) / (1,4) / (-4,-1) / (-5,1) / (-1,-4) / (1,4) / (0,-3) / (-1,0)",
+      "solution": "(1,0) / (0,3) / (-1,-4) / (1,4) / (5,-1) / (4,1) / (-1,-4) / (3,0) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 0,3 / -1,-4 / 1,4 / 5,-1 / 4,1 / -1,-4 / 3,0 / 0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10795",
+      "name": "Ua / Solved",
+      "min_slices": 8,
+      "base_setup": "/ (0,3) / (1,0) / (-3,0) / (-1,0) / (0,-3) / (1,0) / (3,0) / (-1,0)",
+      "solution": "(1,0) / (-3,0) / (-1,0) / (0,3) / (1,0) / (3,0) / (-1,0) / (0,-3) /",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / -3,0 / -1,0 / 0,3 / 1,0 / 3,0 / -1,0 / 0,-3 /"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16122",
+      "name": "Ua / Z",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (2,-1) / (1,1) / (-3,0) / (-3,0) / (-1,2) / (1,1) / (0,-3) / (-1,0)",
+      "solution": "(1,0) / (0,3) / (-1,-1) / (1,-2) / (3,0) / (3,0) / (-1,-1) / (-2,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 0,3 / -1,-1 / 1,-2 / 3,0 / 3,0 / -1,-1 / -2,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16124",
+      "name": "Ub / H",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (0,3) / (-1,-4) / (1,4) / (5,-1) / (4,1) / (-1,-4) / (3,0) / (0,1)",
+      "solution": "(0,-1) / (-3,0) / (1,4) / (-4,-1) / (-5,1) / (-1,-4) / (1,4) / (0,-3) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "0,-1 / -3,0 / 1,4 / -4,-1 / -5,1 / -1,-4 / 1,4 / 0,-3 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10801",
+      "name": "Ub / Solved",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (-3,0) / (-1,0) / (0,3) / (1,0) / (3,0) / (-1,0) / (0,-3) /",
+      "solution": "/ (0,3) / (1,0) / (-3,0) / (-1,0) / (0,-3) / (1,0) / (3,0) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "/ 0,3 / 1,0 / -3,0 / -1,0 / 0,-3 / 1,0 / 3,0 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-10802",
+      "name": "Ub / Ua",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (5,-1) / (-3,0) / (1,1) / (2,-1) / (-3,0) / (1,1) / (-3,0) / (2,0)",
+      "solution": "(-2,0) / (3,0) / (-1,-1) / (3,0) / (-2,1) / (-1,-1) / (3,0) / (-5,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "-2,0 / 3,0 / -1,-1 / 3,0 / -2,1 / -1,-1 / 3,0 / -5,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16125",
+      "name": "Ub / Z",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (2,-1) / (1,1) / (-3,0) / (3,0) / (-1,2) / (1,1) / (0,-3) / (-1,0)",
+      "solution": "(1,0) / (0,3) / (-1,-1) / (1,-2) / (-3,0) / (3,0) / (-1,-1) / (-2,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 0,3 / -1,-1 / 1,-2 / -3,0 / 3,0 / -1,-1 / -2,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16131",
+      "name": "W / O+",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (-1,2) / (1,4) / (-3,3) / (0,-3) / (-4,-1) / (0,-3) / (-2,4) / (-1,0)",
+      "solution": "(1,0) / (2,-4) / (0,3) / (4,1) / (0,3) / (3,-3) / (-1,-4) / (1,-2) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 2,-4 / 0,3 / 4,1 / 0,3 / 3,-3 / -1,-4 / 1,-2 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16132",
+      "name": "W / O-",
+      "min_slices": 8,
+      "base_setup": "(0,-1) / (1,-2) / (-1,-4) / (3,-3) / (0,3) / (4,1) / (0,3) / (2,-4) / (0,1)",
+      "solution": "(0,-1) / (-2,4) / (0,-3) / (-4,-1) / (0,-3) / (-3,3) / (1,4) / (-1,2) / (0,1)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "0,-1 / -2,4 / 0,-3 / -4,-1 / 0,-3 / -3,3 / 1,4 / -1,2 / 0,1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16130",
+      "name": "W / Opp",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (2,-1) / (-5,1) / (3,0) / (-3,0) / (-4,-1) / (3,0) / (-5,1) / (-1,0)",
+      "solution": "(1,0) / (5,-1) / (-3,0) / (4,1) / (3,0) / (-3,0) / (5,-1) / (-2,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 5,-1 / -3,0 / 4,1 / 3,0 / -3,0 / 5,-1 / -2,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16126",
+      "name": "Z / Ua",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (2,-1) / (1,1) / (-3,0) / (0,-3) / (-1,2) / (1,1) / (0,-3) / (-1,0)",
+      "solution": "(1,0) / (0,3) / (-1,-1) / (1,-2) / (0,3) / (3,0) / (-1,-1) / (-2,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 0,3 / -1,-1 / 1,-2 / 0,3 / 3,0 / -1,-1 / -2,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16127",
+      "name": "Z / Ub",
+      "min_slices": 8,
+      "base_setup": "(1,0) / (2,-1) / (1,1) / (-3,0) / (0,3) / (-1,2) / (1,1) / (0,-3) / (-1,0)",
+      "solution": "(1,0) / (0,3) / (-1,-1) / (1,-2) / (0,-3) / (3,0) / (-1,-1) / (-2,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0 / 0,3 / -1,-1 / 1,-2 / 0,-3 / 3,0 / -1,-1 / -2,1 / -1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16265",
+      "name": "O+ / Adj",
+      "min_slices": 9,
+      "base_setup": "(1,0) / (2,-1) / (1,1) / (2,-1) / (-5,1) / (-1,-4) / (-2,1) / (-1,-1) / (3,0) / (0,1)",
+      "solution": "(0,-1) / (-3,0) / (1,1) / (2,-1) / (1,4) / (5,-1) / (-2,1) / (-1,-1) / (-2,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "0,-1/-3,0/1,1/2,-1/1,4/5,-1/-2,1/-1,-1/-2,1/-1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16270",
+      "name": "O- / Adj",
+      "min_slices": 9,
+      "base_setup": "(1,0) / (5,-1) / (-2,1) / (-1,-1) / (-2,1) / (0,-3) / (-1,2) / (1,1) / (0,-3) / (-1,0)",
+      "solution": "(1,0) / (0,3) / (-1,-1) / (1,-2) / (0,3) / (2,-1) / (1,1) / (2,-1) / (-5,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,0/0,3/-1,-1/1,-2/0,3/2,-1/1,1/2,-1/-5,1/-1,0"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ep-scdb-16274",
+      "name": "O- / W",
+      "min_slices": 9,
+      "base_setup": "(1,0) / (2,-1) / (1,1) / (2,-1) / (-5,1) / (-3,0) / (-1,2) / (1,1) / (0,-3) / (-1,3)",
+      "solution": "(1,-3) / (0,3) / (-1,-1) / (1,-2) / (3,0) / (5,-1) / (-2,1) / (-1,-1) / (-2,1) / (-1,0)",
+      "source": "https://speedcubedb.com/a/SQ1/SQ1EP",
+      "source_algorithms": [
+        "1,-3 / 0,3 / -1,-1 / 1,-2 / 3,0 / 5,-1 / -2,1 / -1,-1 / -2,1 / -1,0"
+      ],
+      "verified": true
+    }
+  ],
+  "report": {
+    "cards": 49,
+    "groups": {
+      "4": 2,
+      "5": 3,
+      "6": 9,
+      "7": 7,
+      "8": 25,
+      "9": 3
+    },
+    "source_algorithms": 52
+  }
+}

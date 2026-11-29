@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "4-pll-plus-01",
+      "name": "CwO",
+      "size": 4,
+      "min_slices": 22,
+      "solution": "u2 2R2 u2 2R2 U2 2R2 U R' U' R U' R U R U' R' U R U R2 U' R'",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "u2 2R2 u2 2R2 U2 2R2 U R' U' R U' R U R U' R' U R U R2 U' R'"
+    },
+    {
+      "id": "4-pll-plus-02",
+      "name": "CcwO",
+      "size": 4,
+      "min_slices": 16,
+      "solution": "Uw2 2L2 Uw2 2L2 U2 3Rw' Rw2 R' U2 M2 U2 M' U M2 U M2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "Uw2 2L2 Uw2 2L2 U2 3Rw' Rw2 R' U2 M2 U2 M' U M2 U M2"
+    },
+    {
+      "id": "4-pll-plus-03",
+      "name": "W",
+      "size": 4,
+      "min_slices": 16,
+      "solution": "R' U R' U' R' U' R' U R U Rw2 U2 2R2 Uw2 2R2 Uw2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "R' U R' U' R' U' R' U R U Rw2 U2 2R2 Uw2 2R2 Uw2"
+    },
+    {
+      "id": "4-pll-plus-04",
+      "name": "Pj",
+      "size": 4,
+      "min_slices": 21,
+      "solution": "R U R' U' R' F R2 U' R' U' R U R' F' U' 2L2 U2 2L2 Uw2 2L2 Uw2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "R U R' U' R' F R2 U' R' U' R U R' F' U' 2L2 U2 2L2 Uw2 2L2 Uw2"
+    },
+    {
+      "id": "4-pll-plus-05",
+      "name": "Ba",
+      "size": 4,
+      "min_slices": 20,
+      "solution": "Uw2 2L2 Uw2 2L2 U2 2L2 U R U R' F' R U R' U' R' F R2 U' R'",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "Uw2 2L2 Uw2 2L2 U2 2L2 U R U R' F' R U R' U' R' F R2 U' R'"
+    },
+    {
+      "id": "4-pll-plus-06",
+      "name": "Bb",
+      "size": 4,
+      "min_slices": 16,
+      "solution": "2B2 U2 2B2 u2 2B2 u2 B' U F' U2 B U' B' U2 F B",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "y 2R2 U2 2R2 u2 2R2 u2 R' U L' U2 R U' R' U2 L R"
+    },
+    {
+      "id": "4-pll-plus-07",
+      "name": "Ca",
+      "size": 4,
+      "min_slices": 18,
+      "solution": "Uw2 2L2 Uw2 2L2 U2 Lw2 B L U L U' L' B' L U2 L' U2 L",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "y2 Uw2 2R2 Uw2 2R2 U2 Rw2 F R U R U' R' F' R U2 R' U2 R"
+    },
+    {
+      "id": "4-pll-plus-08",
+      "name": "Cb",
+      "size": 4,
+      "min_slices": 18,
+      "solution": "B' U2 B U2 B' R B U B' U' B' R' Bw2 U2 2B2 Uw2 2B2 Uw2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "y R' U2 R U2 R' F R U R' U' R' F' Rw2 U2 2R2 Uw2 2R2 Uw2"
+    },
+    {
+      "id": "4-pll-plus-09",
+      "name": "Da",
+      "size": 4,
+      "min_slices": 17,
+      "solution": "R' U L' U2 R U' R' U2 R L U' 2L2 U2 2L2 u2 2L2 u2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "y2 L' U R' U2 L U' L' U2 L R U' 2R2 U2 2R2 u2 2R2 u2"
+    },
+    {
+      "id": "4-pll-plus-10",
+      "name": "Db",
+      "size": 4,
+      "min_slices": 19,
+      "solution": "R U R' F' R U R' U' R' F R2 U' R' u2 2R2 u2 2R2 U2 2R2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "R U R' F' R U R' U' R' F R2 U' R' u2 2R2 u2 2R2 U2 2R2"
+    },
+    {
+      "id": "4-pll-plus-11",
+      "name": "Ka",
+      "size": 4,
+      "min_slices": 15,
+      "solution": "2R2 U2 2R2 u2 2R2 u2 B L' B R2 B' L B R2 B2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "2R2 U2 2R2 u2 2R2 u2 y x' R U' R D2 R' U R D2 R2"
+    },
+    {
+      "id": "4-pll-plus-12",
+      "name": "Kb",
+      "size": 4,
+      "min_slices": 15,
+      "solution": "r2 F2 U2 r2 R2 U2 R' B' R F2 R' B R r2 U'",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "r2 F2 U2 r2 R2 U2 x R' D' R U2 R' D R r2 x' U'"
+    },
+    {
+      "id": "4-pll-plus-13",
+      "name": "M",
+      "size": 4,
+      "min_slices": 17,
+      "solution": "Lw2 B2 U2 2L2 U L' U' L U L' D L D' L B2 U Lw2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "y2 Rw2 F2 U2 2R2 U R' U' R U R' D R D' R F2 U Rw2"
+    },
+    {
+      "id": "4-pll-plus-14",
+      "name": "Pa",
+      "size": 4,
+      "min_slices": 20,
+      "solution": "R U R' F' R U R' U' R' F R2 U' R' U' 2R2 U2 2R2 u2 2R2 u2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "R U R' F' R U R' U' R' F R2 U' R' U' 2R2 U2 2R2 u2 2R2 u2"
+    },
+    {
+      "id": "4-pll-plus-15",
+      "name": "Pb",
+      "size": 4,
+      "min_slices": 19,
+      "solution": "2R2 U2 2R2 u2 2R2 u2 R U R' F' R U R' U' R' F R2 U' R'",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "2R2 U2 2R2 u2 2R2 u2 R U R' F' R U R' U' R' F R2 U' R'"
+    },
+    {
+      "id": "4-pll-plus-16",
+      "name": "Diag C",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "F R U' R' U' R U R' F' U' 2R2 U2 2R2 u2 2R2 u2 U' R U R' U' R' F R F'",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "F R U' R' U' R U R' F' U' 2R2 U2 2R2 u2 2R2 u2 U' R U R' U' R' F R F'"
+    },
+    {
+      "id": "4-pll-plus-17",
+      "name": "Q",
+      "size": 4,
+      "min_slices": 22,
+      "solution": "Uw2 Lw2 U2 Lw2 F U L U' L' U L U' L' U L U' L' F' L2 U2 Lw2 Uw2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "z Rw2 Uw2' R2' Uw2' F R U R' U' R U R' U' R U R' U' F' U2' R2 Uw2' Rw2' z'"
+    },
+    {
+      "id": "4-pll-plus-18",
+      "name": "Sa",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "F R U' R' U' R U R' F' R U R' U' R' F R F' U' 2R2 U2 2R2 u2 2R2 u2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "F R U' R' U' R U R' F' R U R' U' R' F R F' U' 2R2 U2 2R2 u2 2R2 u2"
+    },
+    {
+      "id": "4-pll-plus-19",
+      "name": "Sb",
+      "size": 4,
+      "min_slices": 23,
+      "solution": "F R U' R' U' R U R' F' R U R' U' R' F R F' 2R2 U2 2R2 u2 2R2 u2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "F R U' R' U' R U R' F' R U R' U' R' F R F' 2R2 U2 2R2 u2 2R2 u2"
+    },
+    {
+      "id": "4-pll-plus-20",
+      "name": "X",
+      "size": 4,
+      "min_slices": 22,
+      "solution": "Rw2 F2 U2 Rw2 F' U' R' U R U' R' U R U' R' U R F R2 U2 F2 Rw2",
+      "source": "https://speedcubedb.com/a/4x4/PLLParity",
+      "verified": true,
+      "source_notation": "Rw2 F2 U2 Rw2 F' U' R' U R U' R' U R U' R' U R F R2 U2 F2 Rw2"
+    }
+  ]
+}

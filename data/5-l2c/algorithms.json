@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "5-l2c-01",
+      "name": "L2C 1",
+      "size": 5,
+      "min_slices": 8,
+      "solution": "U2 Rw U Rw' U Rw U2 Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "U2 Rw U Rw' U Rw U2 Rw'"
+    },
+    {
+      "id": "5-l2c-02",
+      "name": "L2C 2",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U M' U2 M U Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U M' U2 M U Rw'"
+    },
+    {
+      "id": "5-l2c-03",
+      "name": "L2C 3",
+      "size": 5,
+      "min_slices": 3,
+      "solution": "Rw U Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U Rw'"
+    },
+    {
+      "id": "5-l2c-04",
+      "name": "L2C 4",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U Rw' U' Rw U' Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U Rw' U' Rw U' Rw'"
+    },
+    {
+      "id": "5-l2c-05",
+      "name": "L2C 5",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U' Rw' U' Rw U' Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U' Rw' U' Rw U' Rw'"
+    },
+    {
+      "id": "5-l2c-06",
+      "name": "L2C 6",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U2 Rw' U Rw U2 Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U2 Rw' U Rw U2 Rw'"
+    },
+    {
+      "id": "5-l2c-07",
+      "name": "L2C 7",
+      "size": 5,
+      "min_slices": 3,
+      "solution": "Rw U' Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U' Rw'"
+    },
+    {
+      "id": "5-l2c-08",
+      "name": "L2C 8",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U' Rw' U Rw U Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U' Rw' U Rw U Rw'"
+    },
+    {
+      "id": "5-l2c-09",
+      "name": "L2C 9",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U Rw' U Rw U Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U Rw' U Rw U Rw'"
+    },
+    {
+      "id": "5-l2c-10",
+      "name": "L2C 10",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U2 Rw' U' Rw U2 Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U2 Rw' U' Rw U2 Rw'"
+    },
+    {
+      "id": "5-l2c-11",
+      "name": "L2C 11",
+      "size": 5,
+      "min_slices": 13,
+      "solution": "U2 Rw U Rw' U' Rw U Rw' U' Rw U Rw' U'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "U2 Rw U Rw' U' Rw U Rw' U' Rw U Rw' U'"
+    },
+    {
+      "id": "5-l2c-12",
+      "name": "L2C 12",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U' Rw' U2 Rw U' Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U' Rw' U2 Rw U' Rw'"
+    },
+    {
+      "id": "5-l2c-13",
+      "name": "L2C 13",
+      "size": 5,
+      "min_slices": 3,
+      "solution": "Rw U2 Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U2 Rw'"
+    },
+    {
+      "id": "5-l2c-14",
+      "name": "L2C 14",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U Rw' U' Rw U2 Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U Rw' U' Rw U2 Rw'"
+    },
+    {
+      "id": "5-l2c-15",
+      "name": "L2C 15",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U Rw' U Rw U2 Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U Rw' U Rw U2 Rw'"
+    },
+    {
+      "id": "5-l2c-16",
+      "name": "L2C 16",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U' Rw' U Rw U' Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U' Rw' U Rw U' Rw'"
+    },
+    {
+      "id": "5-l2c-17",
+      "name": "L2C 17",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "Rw U Rw' U' Rw U Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "Rw U Rw' U' Rw U Rw'"
+    },
+    {
+      "id": "5-l2c-18",
+      "name": "L2C 18",
+      "size": 5,
+      "min_slices": 7,
+      "solution": "M' U2 M U Rw U2 Rw'",
+      "source": "https://speedcubedb.com/a/5x5/L2C",
+      "verified": true,
+      "source_notation": "M' U2 M U Rw U2 Rw'"
+    }
+  ]
+}

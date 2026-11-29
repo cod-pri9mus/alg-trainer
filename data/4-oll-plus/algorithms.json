@@ -1,0 +1,575 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "4-oll-plus-01",
+      "name": "OLL 1 + Parity",
+      "size": 4,
+      "min_slices": 26,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R U2 R2 F R F' U2 R' F R F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-dot"
+    },
+    {
+      "id": "4-oll-plus-02",
+      "name": "OLL 2 + Parity",
+      "size": 4,
+      "min_slices": 26,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 F U' F2 D' 3Fw U 3Fw' D F2 U F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-dot"
+    },
+    {
+      "id": "4-oll-plus-03",
+      "name": "OLL 3 + Parity",
+      "size": 4,
+      "min_slices": 28,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Lw F U F' U' 3Lw' U' L F U F' U' L'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-dot"
+    },
+    {
+      "id": "4-oll-plus-04",
+      "name": "OLL 4 + Parity",
+      "size": 4,
+      "min_slices": 26,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 F' L2 F2 U2 F' L' F U2 F2 L2 F",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-dot"
+    },
+    {
+      "id": "4-oll-plus-05",
+      "name": "OLL 5 + Parity",
+      "size": 4,
+      "min_slices": 22,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw' U2 R U R' U 3Rw",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-06",
+      "name": "OLL 6 + Parity",
+      "size": 4,
+      "min_slices": 22,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw U2 R' U' R U' 3Rw'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-07",
+      "name": "OLL 7 + Parity",
+      "size": 4,
+      "min_slices": 22,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw U R' U R U2 3Rw'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-08",
+      "name": "OLL 8 + Parity",
+      "size": 4,
+      "min_slices": 22,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Lw' U' L U' L' U2 3Lw",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-09",
+      "name": "OLL 9 + Parity",
+      "size": 4,
+      "min_slices": 26,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 B U B' U' B' R B2 U B' U' R'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-10",
+      "name": "OLL 10 + Parity",
+      "size": 4,
+      "min_slices": 26,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R U R' U R' F R F' R U2 R'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-11",
+      "name": "OLL 11 + Parity",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw' R2 U R' U R U2 R' U M'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-12",
+      "name": "OLL 12 + Parity",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 S F' U' F U' F' U2 F U' S'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-13",
+      "name": "OLL 13 + Parity",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 F U R U2 R' U' R U R' F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-14",
+      "name": "OLL 14 + Parity",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R' F R U R' F' R F U' F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-15",
+      "name": "OLL 15 + Parity",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw' U' 3Rw R' U' R U 3Rw' U 3Rw",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-16",
+      "name": "OLL 16 + Parity",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw U 3Rw' R U R' U' 3Rw U' 3Rw'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-17",
+      "name": "OLL 17 + Parity",
+      "size": 4,
+      "min_slices": 28,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R U R' U R' F R F' U2 R' F R F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-dot"
+    },
+    {
+      "id": "4-oll-plus-18",
+      "name": "OLL 18 + Parity",
+      "size": 4,
+      "min_slices": 27,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 B U2 B2 R B R' U2 S' U B U' 3Bw'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-dot"
+    },
+    {
+      "id": "4-oll-plus-19",
+      "name": "OLL 19 + Parity",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 M B U B' M' U' B' R B R'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-dot"
+    },
+    {
+      "id": "4-oll-plus-20",
+      "name": "OLL 20 + Parity",
+      "size": 4,
+      "min_slices": 26,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw U R' U' M2 U R U' R' U' M'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-dot"
+    },
+    {
+      "id": "4-oll-plus-21",
+      "name": "OLL 21 + Parity",
+      "size": 4,
+      "min_slices": 26,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R U R' U R U' R' U R U2 R'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-cross"
+    },
+    {
+      "id": "4-oll-plus-22",
+      "name": "OLL 22 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R U2 R2 U' R2 U' R2 U2 R",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-cross"
+    },
+    {
+      "id": "4-oll-plus-23",
+      "name": "OLL 23 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R2 D R' U2 R D' R' U2 R'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-cross"
+    },
+    {
+      "id": "4-oll-plus-24",
+      "name": "OLL 24 + Parity",
+      "size": 4,
+      "min_slices": 23,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw U R' U' 3Rw' F R F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-cross"
+    },
+    {
+      "id": "4-oll-plus-25",
+      "name": "OLL 25 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R U2 R D R' U2 R D' R2",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-cross"
+    },
+    {
+      "id": "4-oll-plus-26",
+      "name": "OLL 26 + Parity",
+      "size": 4,
+      "min_slices": 22,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 B U2 B' U' B U' B'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-cross"
+    },
+    {
+      "id": "4-oll-plus-27",
+      "name": "OLL 27 + Parity",
+      "size": 4,
+      "min_slices": 22,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R U R' U R U2 R'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-cross"
+    },
+    {
+      "id": "4-oll-plus-28",
+      "name": "OLL 28 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw U R' U' M U R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-29",
+      "name": "OLL 29 + Parity",
+      "size": 4,
+      "min_slices": 26,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw2 D' 3Rw U 3Rw' D 3Rw2 U' 3Rw' U' 3Rw",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-30",
+      "name": "OLL 30 + Parity",
+      "size": 4,
+      "min_slices": 26,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 B U L U2 L' U' L U2 L' U' B'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-31",
+      "name": "OLL 31 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R' U' F U R U' R' F' R",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-32",
+      "name": "OLL 32 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 S R U R' U' R' F R 3Fw'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-33",
+      "name": "OLL 33 + Parity",
+      "size": 4,
+      "min_slices": 23,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R U R' U' R' F R F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-34",
+      "name": "OLL 34 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw B 3Rw' U' 3Bw' U' B U S'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-35",
+      "name": "OLL 35 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R U2 R2 F R F' R U2 R'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-36",
+      "name": "OLL 36 + Parity",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 B U B2 R' U' R U B2 U2 B'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-37",
+      "name": "OLL 37 + Parity",
+      "size": 4,
+      "min_slices": 23,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 F R' F' R U R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-38",
+      "name": "OLL 38 + Parity",
+      "size": 4,
+      "min_slices": 27,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R U R' U R U' R' U' R' F R F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-39",
+      "name": "OLL 39 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Lw' 3Fw U 3Fw' U' 3Fw' L 3Fw M",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-40",
+      "name": "OLL 40 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 B' R B U B' U' R' U B",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-41",
+      "name": "OLL 41 + Parity",
+      "size": 4,
+      "min_slices": 28,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 L U L' U L U2 L' B L U L' U' B'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-42",
+      "name": "OLL 42 + Parity",
+      "size": 4,
+      "min_slices": 28,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R' U' R U' R' U2 R F R U R' U' F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-43",
+      "name": "OLL 43 + Parity",
+      "size": 4,
+      "min_slices": 21,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 B' U' R' U R B",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-44",
+      "name": "OLL 44 + Parity",
+      "size": 4,
+      "min_slices": 21,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Fw R U R' U' 3Fw'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-45",
+      "name": "OLL 45 + Parity",
+      "size": 4,
+      "min_slices": 21,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 F R U R' U' F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-46",
+      "name": "OLL 46 + Parity",
+      "size": 4,
+      "min_slices": 23,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R' U' R' F R F' U R",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-47",
+      "name": "OLL 47 + Parity",
+      "size": 4,
+      "min_slices": 27,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 L F' L' F U2 F U' F' U F U2 F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-48",
+      "name": "OLL 48 + Parity",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 F R U R' U' R U R' U' F'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-49",
+      "name": "OLL 49 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Lw U' 3Lw2 U 3Lw2 U 3Lw2 U' 3Lw",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-50",
+      "name": "OLL 50 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw' U 3Rw2 U' 3Rw2 U' 3Rw2 U 3Rw'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-51",
+      "name": "OLL 51 + Parity",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 B U L U' L' U L U' L' B'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-52",
+      "name": "OLL 52 + Parity",
+      "size": 4,
+      "min_slices": 25,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 L' B' U' B U' L U L' U L",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-53",
+      "name": "OLL 53 + Parity",
+      "size": 4,
+      "min_slices": 26,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw' U' R U' R' U R U' R' U2 3Rw",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-54",
+      "name": "OLL 54 + Parity",
+      "size": 4,
+      "min_slices": 26,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw U R' U R U' R' U R U2 3Rw'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-angle"
+    },
+    {
+      "id": "4-oll-plus-55",
+      "name": "OLL 55 + Parity",
+      "size": 4,
+      "min_slices": 27,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 B' R U B U' B2 R' B2 U B' U' B",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-56",
+      "name": "OLL 56 + Parity",
+      "size": 4,
+      "min_slices": 29,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 3Rw U 3Rw' U R U' R' U R U' R' 3Rw U' 3Rw'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    },
+    {
+      "id": "4-oll-plus-57",
+      "name": "OLL 57 + Parity",
+      "size": 4,
+      "min_slices": 24,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2 R U R' U' M' U R U' 3Rw'",
+      "source": "https://speedcubedb.com/a/3x3/OLL",
+      "verified": true,
+      "group": "oll-line"
+    }
+  ]
+}

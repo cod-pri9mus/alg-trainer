@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "3-pll-01",
+      "name": "Aa",
+      "size": 3,
+      "min_slices": 9,
+      "solution": "R' F R' B2 R F' R' B2 R2",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "x R' U R' D2 R U' R' D2 R2 x'"
+    },
+    {
+      "id": "3-pll-02",
+      "name": "Ab",
+      "size": 3,
+      "min_slices": 9,
+      "solution": "R2 B2 R F R' B2 R F' R",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "x R2 D2 R U R' D2 R U' R x'"
+    },
+    {
+      "id": "3-pll-03",
+      "name": "E",
+      "size": 3,
+      "min_slices": 16,
+      "solution": "B L' B' R B L B' R' B L B' R B L' B' R'",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "y x' R U' R' D R U R' D' R U R' D R U' R' D' x"
+    },
+    {
+      "id": "3-pll-04",
+      "name": "F",
+      "size": 3,
+      "min_slices": 18,
+      "solution": "B' U' R' B U B' U' B' R B2 U' B' U' B U B' U B",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "y R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R"
+    },
+    {
+      "id": "3-pll-05",
+      "name": "Ga",
+      "size": 3,
+      "min_slices": 15,
+      "solution": "R2 U R' U R' U' R U' R2 D U' R' U R D'",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "R2 U R' U R' U' R U' R2 D U' R' U R D'"
+    },
+    {
+      "id": "3-pll-06",
+      "name": "Gb",
+      "size": 3,
+      "min_slices": 15,
+      "solution": "D R' U' R U D' R2 U R' U R U' R U' R2",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "D R' U' R U D' R2 U R' U R U' R U' R2"
+    },
+    {
+      "id": "3-pll-07",
+      "name": "Gc",
+      "size": 3,
+      "min_slices": 15,
+      "solution": "R2 U' R U' R U R' U R2 D' U R U' R' D",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "R2 U' R U' R U R' U R2 D' U R U' R' D"
+    },
+    {
+      "id": "3-pll-08",
+      "name": "Gd",
+      "size": 3,
+      "min_slices": 15,
+      "solution": "R U R' U' D R2 U' R U' R' U R' U R2 D'",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "R U R' U' D R2 U' R U' R' U R' U R2 D'"
+    },
+    {
+      "id": "3-pll-09",
+      "name": "H",
+      "size": 3,
+      "min_slices": 7,
+      "solution": "M2 U M2 U2 M2 U M2",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "M2 U M2 U2 M2 U M2"
+    },
+    {
+      "id": "3-pll-10",
+      "name": "Ja",
+      "size": 3,
+      "min_slices": 10,
+      "solution": "L2 D L D' L B2 l' B l B2",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "y2 x R2 F R F' R U2 r' U r U2 x'"
+    },
+    {
+      "id": "3-pll-11",
+      "name": "Jb",
+      "size": 3,
+      "min_slices": 13,
+      "solution": "R U R' F' R U R' U' R' F R2 U' R'",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "R U R' F' R U R' U' R' F R2 U' R'"
+    },
+    {
+      "id": "3-pll-12",
+      "name": "Na",
+      "size": 3,
+      "min_slices": 21,
+      "solution": "R U R' U R U R' F' R U R' U' R' F R2 U' R' U2 R U' R'",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "R U R' U R U R' F' R U R' U' R' F R2 U' R' U2 R U' R'"
+    },
+    {
+      "id": "3-pll-13",
+      "name": "Nb",
+      "size": 3,
+      "min_slices": 17,
+      "solution": "R' U R U' R' F' U' F R U R' F R' F' R U' R",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "R' U R U' R' F' U' F R U R' F R' F' R U' R"
+    },
+    {
+      "id": "3-pll-14",
+      "name": "Ra",
+      "size": 3,
+      "min_slices": 15,
+      "solution": "B U' B' U' B U B D B' U' B D' B' U2 B'",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "y R U' R' U' R U R D R' U' R D' R' U2 R'"
+    },
+    {
+      "id": "3-pll-15",
+      "name": "Rb",
+      "size": 3,
+      "min_slices": 13,
+      "solution": "R' U2 R U2 R' F R U R' U' R' F' R2",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "R' U2 R U2 R' F R U R' U' R' F' R2"
+    },
+    {
+      "id": "3-pll-16",
+      "name": "T",
+      "size": 3,
+      "min_slices": 14,
+      "solution": "R U R' U' R' F R2 U' R' U' R U R' F'",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "R U R' U' R' F R2 U' R' U' R U R' F'"
+    },
+    {
+      "id": "3-pll-17",
+      "name": "Ua",
+      "size": 3,
+      "min_slices": 7,
+      "solution": "M2 U M' U2 M U M2",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "y2 M2 U M U2 M' U M2"
+    },
+    {
+      "id": "3-pll-18",
+      "name": "Ub",
+      "size": 3,
+      "min_slices": 7,
+      "solution": "M2 U' M' U2 M U' M2",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "y2 M2 U' M U2 M' U' M2"
+    },
+    {
+      "id": "3-pll-19",
+      "name": "V",
+      "size": 3,
+      "min_slices": 16,
+      "solution": "R' U R' U' R D' R' D R' U D' R2 U' R2 D R2",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "R' U R' U' R D' R' D R' U D' R2 U' R2 D R2"
+    },
+    {
+      "id": "3-pll-20",
+      "name": "Y",
+      "size": 3,
+      "min_slices": 17,
+      "solution": "F R U' R' U' R U R' F' R U R' U' R' F R F'",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "F R U' R' U' R U R' F' R U R' U' R' F R F'"
+    },
+    {
+      "id": "3-pll-21",
+      "name": "Z",
+      "size": 3,
+      "min_slices": 9,
+      "solution": "M' U' M2 U' M2 U' M' U2 M2",
+      "source": "https://speedcubedb.com/a/3x3/PLL",
+      "verified": true,
+      "source_notation": "M' U' M2 U' M2 U' M' U2 M2"
+    }
+  ]
+}

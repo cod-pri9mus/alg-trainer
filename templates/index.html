@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="{{ lang }}" data-api-base="{{ api_base }}"{% if cube_key %} data-cube="true"{% endif %} data-messages="{{ messages | tojson | forceescape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="local-token" content="{{ token }}">
+  <title>{{ disciplines[discipline][0] }} {{ t(trainers[active_trainer][0]) }} Trainer</title>
+  <link rel="icon" href="{{ url_for('static', filename='icons/icon.svg') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script type="module" src="{{ url_for('static', filename='js/app.js') }}"></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="brandGroup">
+      <div class="brand"><img src="/static/icons/icon.svg" alt=""><div><strong>{{ disciplines[discipline][0] }}</strong><span>Trainer</span></div></div>
+      <select id="trainerDiscipline" aria-label="{{ t('Дисциплина') }}">
+        {% for key, (label, path) in disciplines.items() %}
+        <option value="{{ path }}"{% if key == discipline %} selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+      <select id="trainerStage" aria-label="{{ t('Тренажёр') }}">
+        {% for key, (label, path) in trainers.items() %}
+        <option value="{{ path }}"{% if key == active_trainer %} selected{% endif %}>{{ t(label) }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <label class="topField">{{ t('Режим') }} <select id="mode"><option value="shuffle">{{ t('Равномерный') }}</option><option value="weak">{{ t('Слабые ситуации') }}</option><option value="random">{{ t('Случайный') }}</option></select></label>
+    <label class="topField">{{ t('Сессия') }} <select id="session"></select></label>
+    {% if not cube_key %}<label class="topField finalTurn" title="{{ t('Добавляет поворот обоих слоёв в конец следующего скрамбла') }}"><input type="checkbox" id="finalTurn"> {{ t('Доворот') }}</label>{% endif %}
+    <label class="topField">{{ t('Язык') }} <select id="language"><option value="ru"{% if lang == 'ru' %} selected{% endif %}>RU</option><option value="en"{% if lang == 'en' %} selected{% endif %}>EN</option></select></label>
+    <nav>
+      {% if cube_key == '3-f2l' %}
+      <label class="topField">{{ t('Слот F2L') }} <select id="cubeSlot">
+        <option value="FR">{{ t('Передний правый') }} (FR)</option><option value="FL">{{ t('Передний левый') }} (FL)</option>
+        <option value="BR">{{ t('Задний правый') }} (BR)</option><option value="BL">{{ t('Задний левый') }} (BL)</option>
+      </select></label>
+      {% endif %}
+      <button id="openStats">{{ t('Статистика') }}</button><button id="openSettings">{{ t('Настройки') }}</button><button id="shutdown" class="danger" title="{{ t('Выключить сервер') }}" aria-label="{{ t('Выключить сервер') }}">✕</button>
+    </nav>
+  </header>
+  <div id="notice" role="status" hidden></div>
+  <div id="tabBlock" class="notice" hidden>{{ t('Тренировка открыта в другой вкладке.') }} <button id="takeover">{{ t('Перенести сюда') }}</button></div>
+  <main id="layout">
+    <aside class="panel cases" id="casePanel">
+      {% if cube_key %}
+      <div class="cubeColors">
+        <h2>{{ t('Цвета кубика') }}</h2>
+        <label class="topField">{{ t('Верх') }} <select id="cubeUp"></select></label>
+        <label class="topField">{{ t('Перед') }} <select id="cubeFront"></select></label>
+      </div>
+      {% endif %}
+      <div class="panelHeader"><h2>{{ t('Ситуации') }}</h2><span id="selectedCount" class="count"></span></div>
+      <div class="selection"><input id="search" type="search" placeholder="{{ t('Поиск ситуаций') }}" aria-label="{{ t('Поиск ситуаций') }}">
+        <div class="smallActions"><button id="selectAll">{{ t('Выбрать все') }}</button><button id="clearPool">{{ t('Снять выбор') }}</button></div></div>
+      <p id="catalogCount" class="count catalogCount" hidden></p>
+      <div id="groups" class="scroll"></div>
+    </aside>
+    <section class="panel workspace" aria-label="{{ t('Тренировка') }}">
+      <div class="caseHeading"><span id="difficulty" class="pill"></span><h1 id="caseName"></h1></div>
+      <div id="empty" hidden><h1>{{ t('Нет ситуаций для тренировки') }}</h1><p id="emptyHint"></p></div>
+      <div id="task" hidden>
+        <div class="moveBox"><div class="sectionLine"><h2>{{ t('Скрамбл') }}</h2><button id="copyScramble">{{ t('Копировать') }}</button></div><div id="scramble" class="moves"></div></div>
+        <div id="shape" class="shape"></div>
+        {% if obl %}<div class="oblReference"><button id="oblReference">{{ t('OBL Skip · исходное положение') }}</button></div>{% endif %}
+        <div class="clock"><output id="timer" data-state="IDLE">0.00</output><p id="timerHelp">{{ t('Удерживайте Space для старта') }}</p></div>
+        <div class="solutionRow">
+          <input type="checkbox" id="showSolution" aria-label="{{ t('Показывать решение') }}" title="{{ t('Показывать решение') }}" aria-controls="algorithm">
+          <div class="moveBox solution"><div class="sectionLine"><h2>{{ t('Решение') }}</h2><button id="copySolution">{{ t('Копировать') }}</button></div><div id="algorithm" class="moves"></div></div>
+        </div>
+        <div class="trainingFooter"><div><span id="progress"></span><progress id="cycle"></progress></div><button id="next" class="primary">{{ t('Следующий скрамбл') }}</button><button id="retry" class="primary" hidden>{{ t('Повторить запись') }}</button></div>
+      </div>
+    </section>
+    <aside class="panel history" id="historyPanel">
+      <div class="panelHeader"><h2>{{ t('Сессия') }}</h2><button id="manageSessions">{{ t('Управление') }}</button></div>
+      <div class="metrics" id="quickStats"></div>
+      <div class="listHeader"><h3>{{ t('Последние попытки') }}</h3></div><div id="history" class="scroll"></div>
+    </aside>
+  </main>
+  {% if obl %}
+  <dialog id="oblReferenceDialog">
+    <div class="dialogHead"><h2>OBL Skip</h2><button data-close aria-label="{{ t('Закрыть') }}">✕</button></div>
+    <div class="dialogBody">
+      <div id="oblSolvedShape" class="shape"></div>
+      <p>{{ t('Исходное положение · чёрный сверху, белый снизу') }}</p>
+    </div>
+  </dialog>
+  {% endif %}
+  <dialog id="settingsDialog">
+    <div class="dialogHead"><h2>{{ t('Настройки') }}</h2><button data-close aria-label="{{ t('Закрыть') }}">✕</button></div>
+    <div class="dialogBody controls">
+      <label>{{ t('Удержание Space, мс') }} <input id="holdTime" type="number" min="100" max="1500" step="1"></label>
+      <fieldset><legend>{{ t('Показывать в тренировке') }}</legend>
+        <label><input type="checkbox" data-visible="name"> {{ t('Название') }}</label>
+        <label><input type="checkbox" data-visible="slices"> {{ t('Ходы' if cube_key else 'Число слайсов') }}</label>
+        <label><input type="checkbox" data-visible="shape"> {{ t('Форму') }}</label>
+        <label><input type="checkbox" data-visible="solution"> {{ t('Решение') }}</label>
+      </fieldset>
+      <fieldset><legend>{{ t('Боковые панели') }}</legend>
+        <label><input type="checkbox" data-panel="cases"> {{ t('Ситуации') }}</label>
+        <label><input type="checkbox" data-panel="history"> {{ t('История') }}</label>
+      </fieldset>
+    </div>
+  </dialog>
+  <dialog id="sessionDialog">
+    <div class="dialogHead"><h2>{{ t('Сессии') }}</h2><button data-close aria-label="{{ t('Закрыть') }}">✕</button></div>
+    <div class="dialogBody controls">
+      <label>{{ t('Название') }} <input id="sessionName" maxlength="80"></label>
+      <div class="inline"><button id="newSession" class="primary">{{ t('Создать') }}</button><button id="renameSession">{{ t('Переименовать активную') }}</button></div>
+      <div class="inline"><button id="clearSession" class="danger">{{ t('Очистить историю') }}</button><button id="deleteSession" class="danger">{{ t('Удалить активную') }}</button></div>
+    </div>
+  </dialog>
+  <dialog id="attemptDialog">
+    <div class="dialogHead"><h2>{{ t('Попытка') }}</h2><button data-close aria-label="{{ t('Закрыть') }}">✕</button></div>
+    <div id="attemptDetails" class="dialogBody"></div>
+  </dialog>
+  <dialog id="statsDialog" class="wide">
+    <div class="dialogHead"><h2>{{ t('Статистика') }}</h2><button data-close aria-label="{{ t('Закрыть') }}">✕</button></div>
+    <div class="dialogBody">
+      <div class="filters">
+        <label>{{ t('Сессия') }} <select id="filterSession"></select></label>
+        <label>{{ t('Период') }} <select id="filterDays"><option value="0">{{ t('Всё время') }}</option><option value="7">{{ t('7 дней') }}</option><option value="30">{{ t('30 дней') }}</option></select></label>
+        <label>{{ t('Ситуация') }} <select id="filterCase"></select></label>
+        <label>{{ t('Ходы' if cube_key else 'Слайсы') }} <select id="filterSlices"></select></label>
+      </div>
+      <div id="fullStats" class="metrics full"></div>
+      <div class="chartHeader"><h3>{{ t('Время попыток') }}</h3><div class="inline"><label><input type="checkbox" data-series="mean"> {{ t('Среднее 5') }}</label><label><input type="checkbox" data-series="ao5"> Ao5</label><label><input type="checkbox" data-series="ao12"> Ao12</label></div></div>
+      <canvas id="lineChart" aria-label="{{ t('График времени попыток') }}"></canvas><p id="chartHint" aria-live="polite"></p>
+      <h3>{{ t('По числу ходов' if cube_key else 'Категории по числу слайсов') }}</h3><div id="categoryChart"></div>
+      <div class="chartHeader"><h3>{{ t('Освоение ситуаций') }}</h3><div class="inline"><input id="statsSearch" type="search" placeholder="{{ t('Поиск') }}" aria-label="{{ t('Поиск по таблице') }}"><select id="statsSort" aria-label="{{ t('Порядок сортировки') }}"><option value="name">{{ t('По названию') }}</option><option value="slow">{{ t('Сначала медленные') }}</option><option value="new">{{ t('Сначала неизученные') }}</option><option value="old">{{ t('Давно тренировались') }}</option><option value="improved">{{ t('Сначала улучшившиеся') }}</option></select></div></div>
+      <div class="tableScroll"><table id="caseStats"><thead><tr><th>{{ t('Ситуация') }}</th><th>{{ t('Ходы' if cube_key else 'Слайсы') }}</th><th>Count</th><th>Best</th><th>Mean</th><th>{{ t('Среднее 5 / 12') }}</th><th>Ao5 / Ao12</th><th>{{ t('Динамика') }}</th><th>{{ t('К медиане') }}</th><th>{{ t('Последняя попытка') }}</th></tr></thead><tbody></tbody></table></div>
+    </div>
+  </dialog>
+</body>
+</html>

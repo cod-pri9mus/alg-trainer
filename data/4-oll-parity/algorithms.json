@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "4-oll-parity-01",
+      "name": "Basic",
+      "size": 4,
+      "min_slices": 15,
+      "solution": "Rw' U2 Rw U2 Rw U2 Rw2 F2 Rw' U2 Rw' U2 F2 Rw2 F2",
+      "source": "https://speedcubedb.com/a/4x4/OLLParity",
+      "verified": true,
+      "source_notation": "Rw' U2' Rw U2 Rw U2' Rw2' F2 Rw' U2 Rw' U2' F2 Rw2 F2",
+      "group": "oll-cross"
+    },
+    {
+      "id": "4-oll-parity-02",
+      "name": "Pure",
+      "size": 4,
+      "min_slices": 15,
+      "solution": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2",
+      "source": "https://speedcubedb.com/a/4x4/OLLParity",
+      "verified": true,
+      "source_notation": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2",
+      "group": "oll-cross"
+    },
+    {
+      "id": "4-oll-parity-03",
+      "name": "M",
+      "size": 4,
+      "min_slices": 17,
+      "solution": "M Rw2 B2 U2 Lw U2 Rw' U2 Rw U2 F2 Rw F2 Lw' B2 Rw2 M'",
+      "source": "https://speedcubedb.com/a/4x4/OLLParity",
+      "verified": true,
+      "source_notation": "M Rw2 B2 U2 Lw U2 Rw' U2 Rw U2 F2 Rw F2 Lw' B2 Rw2 M'",
+      "group": "oll-cross"
+    }
+  ]
+}
