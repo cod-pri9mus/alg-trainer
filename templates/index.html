@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="local-token" content="{{ token }}">
-  <title>{{ disciplines[discipline][0] }} {{ t(trainers[active_trainer][0]) }} Trainer</title>
+  <title>{{ t(disciplines[discipline][0]) }} {{ t(trainers[active_trainer][0]) }} Trainer</title>
   <link rel="icon" href="{{ url_for('static', filename='icons/icon.svg') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
   <script type="module" src="{{ url_for('static', filename='js/app.js') }}"></script>
@@ -12,10 +12,10 @@
 <body>
   <header class="bar">
     <div class="brandGroup">
-      <div class="brand"><img src="/static/icons/icon.svg" alt=""><div><strong>{{ disciplines[discipline][0] }}</strong><span>Trainer</span></div></div>
+      <div class="brand"><img src="/static/icons/icon.svg" alt=""><div><strong>{{ t(disciplines[discipline][0]) }}</strong><span>Trainer</span></div></div>
       <select id="trainerDiscipline" aria-label="{{ t('Дисциплина') }}">
         {% for key, (label, path) in disciplines.items() %}
-        <option value="{{ path }}"{% if key == discipline %} selected{% endif %}>{{ label }}</option>
+        <option value="{{ path }}"{% if key == discipline %} selected{% endif %}>{{ t(label) }}</option>
         {% endfor %}
       </select>
       <select id="trainerStage" aria-label="{{ t('Тренажёр') }}">
@@ -42,7 +42,7 @@
   <div id="tabBlock" class="notice" hidden>{{ t('Тренировка открыта в другой вкладке.') }} <button id="takeover">{{ t('Перенести сюда') }}</button></div>
   <main id="layout">
     <aside class="panel cases" id="casePanel">
-      {% if cube_key %}
+      {% if cube_palette_picker %}
       <div class="cubeColors">
         <h2>{{ t('Цвета кубика') }}</h2>
         <label class="topField">{{ t('Верх') }} <select id="cubeUp"></select></label>

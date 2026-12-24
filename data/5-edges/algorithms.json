@@ -178,8 +178,8 @@
       "id": "5-l3e-04",
       "name": "L3E 4",
       "size": 5,
-      "min_slices": 22,
-      "solution": "B B Rw' F R' F' R U' R U Rw B' B' Rw' F R' F' R U' R U Rw",
+      "min_slices": 20,
+      "solution": "B2 Rw' F R' F' R U' R U Rw B2 Rw' F R' F' R U' R U Rw",
       "source": "https://speedcubedb.com/a/5x5/L2E",
       "verified": true,
       "group": "L3E"

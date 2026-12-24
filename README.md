@@ -1,6 +1,6 @@
 # Alg Trainer
 
-An offline Windows trainer for Square-1, 3×3, 4×4, and 5×5. Choose cases, apply the displayed scramble to your puzzle, and time your solve.
+An offline Windows trainer for Square-1, 2×2 through 5×5, Pyraminx, Skewb, Megaminx, and FTO. Choose cases, apply the displayed scramble to your puzzle, and time your solve.
 
 ## Install on Windows
 
@@ -12,11 +12,13 @@ The standalone window requires the .NET 8 Desktop Runtime and Microsoft WebView2
 
 ## Cube disciplines
 
-The **Event** menu comes before the algset menu. Choose Square-1, 3×3, 4×4, or 5×5. For cubes, choose your U and F colors above the case list. F2L drills one pair at a time in the selected FR, FL, BR, or BL slot.
+The **Event** menu comes before the algset menu. For cubes, choose your U and F colors above the case list. F2L drills one pair at a time in the selected FR, FL, BR, or BL slot.
 
-- **3×3:** 57 OLL, 21 PLL, and 41 F2L cases from SpeedCubeDB.
+- **3×3:** 57 OLL, 21 PLL, and 41 F2L cases from SpeedCubeDB. ZBLL (472) and ZBLS (302) use SpeedCube Quest.
 - **4×4:** OLL parity, PLL parity, and PLL + Parity come from the corresponding SpeedCubeDB catalogs. OLL + Parity combines the published pure parity algorithm with the OLL set. L2E, L4E, L2C, and Half Centers are generated exercise sets checked for the requested edge or center configuration.
 - **5×5:** 18 published L2C and 13 published L2E cases. The **Edges** algset contains L2E, L3E, and L4E groups. L3E and L4E each have 12 generated exercises checked for exactly three or four unpaired edges.
+- **2×2:** Ortega, CLL, EG-1, EG-2, LEG-1, TCLL+, TCLL−, FH, TEG-1, TEG-2, and LS.
+- **Pyraminx:** LL, L3E, and L4E. **Skewb:** CLL + U, L4C, L5C, and L2L. **Megaminx:** 2-Look OLL & PLL, OLL, and PLL.
 
 The 3×3 OLL and 4×4 OLL + Parity case lists are grouped by edge pattern in the order Dot, L-shape, Line, and Cross. OLL + Parity uses the pattern after the parity fix. Half Centers drills start with three center bars and three Yau cross edges already solved.
 
@@ -25,6 +27,14 @@ To rebuild the cube catalog from the saved HTML:
 ```powershell
 .\.venv\Scripts\python.exe cube_import.py cube-source-cache
 ```
+
+## Face-Turning Octahedron
+
+FTO includes 19 generated L2C center layouts, 95 LBT cases, and 179, 44, and 17 entries for 1-, 2-, and 3-Look L3T. The multi-look sets keep the PF, TCP, TL, and LT groups from the source. Some TCP names represent the same starting position with alternative solutions.
+
+The FTO catalogs use only outer face turns in the displayed setups and solutions. Regrips, wide turns, and slices in source algorithms are converted during import. PF and TL finish at the next stage. Other drills include a complete solution for the training position. The diagrams use the cubing.js 0.66.1 FTO net (MPL-2.0).
+
+Sources include [Wegner's LBT table](https://zwegner.github.io/cubing/fto/lbt-algs.html), [Cubemuch's LBT catalog](https://cubemuch.com/en/algs/fto/lbt/), and the HCubist [1-Look](https://hcubist.com/learn/algorithms/fto-1l3t/), [2-Look](https://hcubist.com/learn/algorithms/fto-2-look-l3t/), and [3-Look](https://hcubist.com/learn/algorithms/fto-3-look-l3t/) tables.
 
 ## Run from source
 

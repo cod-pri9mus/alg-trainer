@@ -14,7 +14,7 @@ from flask import Flask, jsonify, render_template, request
 from werkzeug.exceptions import HTTPException
 from werkzeug.middleware.dispatcher import DispatcherMiddleware
 from cube import apply_cube, inverse_tokens, moves, solved
-from cube_catalog import CUBE_SETS, SLOTS, valid_palette
+from cube_catalog import CUBE_SETS, NON_CUBES, SLOTS, valid_palette
 from werkzeug.serving import make_server
 
 from shape_solver import distances, key
@@ -30,7 +30,8 @@ TRAINERS = {"cs": ("Cubeshape", "/"), "obl": ("OBL", "/obl/"),
             **{stage: (stage.upper(), f"/{stage}/") for stage in STAGES}}
 CUBE_TRAINERS = {key: (discipline, label) for discipline, entries in CUBE_SETS.items() for key, label in entries}
 DISCIPLINES = {"sq1": ("Square-1", "/"),
-               **{label: (label.replace("x", "×"), f"/{entries[0][0]}/") for label, entries in CUBE_SETS.items()}}
+               **{label: (NON_CUBES.get(label, label.replace("x", "×")), f"/{entries[0][0]}/")
+                  for label, entries in CUBE_SETS.items()}}
 
 
 def verified_cases(root, *, obl=False, stage=None, cube=False):
@@ -45,6 +46,10 @@ def verified_cases(root, *, obl=False, stage=None, cube=False):
         if not cases or len({case["id"] for case in cases}) != len(cases):
             raise ValueError("Некорректная база кубика")
         for case in cases:
+            if "setup" in case:
+                if not case.get("setup") or not case.get("solution") or not (case.get("size") or case.get("shape")):
+                    raise ValueError(f"Неполная карточка {case['id']}")
+                continue
             seq, size = moves(case["solution"]), case["size"]
             state = apply_cube(size, inverse_tokens(seq))
             if state == solved(size) or apply_cube(size, seq, state) != solved(size):
@@ -104,6 +109,8 @@ def create_app(root=DATA, *, port=None, stop=None, obl=False, stage=None, cube_k
     database_path = root / "algorithms.json"
     report = read_json(database_path).get("report", {}) if database_path.exists() else {}
     catalog = {key: report[key] for key in ("cards", "source_algorithms") if key in report}
+    if "label" in report:
+        catalog["label"] = report["label"]
     if obl:
         catalog["label"] = "SQ1 OBL"
         catalog["solved_shape"] = colored_snapshot(SOLVED)
@@ -200,6 +207,7 @@ def create_app(root=DATA, *, port=None, stop=None, obl=False, stage=None, cube_k
         return render_template("index.html", token=token, lang=lang, t=translate, obl=obl,
                                api_base=request.script_root, trainers=trainers,
                                disciplines=DISCIPLINES, discipline=discipline, cube_key=cube_key,
+                               cube_palette_picker=bool(cube_key and discipline not in NON_CUBES),
                                active_trainer=cube_key or stage or ("obl" if obl else "cs"),
                                messages=english if lang == "en" else {})
 

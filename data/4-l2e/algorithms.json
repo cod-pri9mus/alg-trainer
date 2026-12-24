@@ -5,8 +5,8 @@
       "id": "4-l2e-01",
       "name": "L2E 1",
       "size": 4,
-      "min_slices": 13,
-      "solution": "D' D Rw' F R' F' R U' R U Rw D' D",
+      "min_slices": 9,
+      "solution": "Rw' F R' F' R U' R U Rw",
       "source": "https://speedcubedb.com/a/5x5/L2E",
       "verified": true,
       "group": "L2E"
@@ -15,8 +15,8 @@
       "id": "4-l2e-02",
       "name": "L2E 2",
       "size": 4,
-      "min_slices": 13,
-      "solution": "B B Rw' F R' F' R U' R U Rw B' B'",
+      "min_slices": 11,
+      "solution": "B2 Rw' F R' F' R U' R U Rw B2",
       "source": "https://speedcubedb.com/a/5x5/L2E",
       "verified": true,
       "group": "L2E"
@@ -46,7 +46,7 @@
       "name": "L2E 5",
       "size": 4,
       "min_slices": 13,
-      "solution": "B R' Rw' F R' F' R U' R U Rw R B'",
+      "solution": "R' U Rw' F R' F' R U' R U Rw U' R",
       "source": "https://speedcubedb.com/a/5x5/L2E",
       "verified": true,
       "group": "L2E"
@@ -56,7 +56,7 @@
       "name": "L2E 6",
       "size": 4,
       "min_slices": 13,
-      "solution": "R D Rw' F R' F' R U' R U Rw D' R'",
+      "solution": "R F' Rw' F R' F' R U' R U Rw F R'",
       "source": "https://speedcubedb.com/a/5x5/L2E",
       "verified": true,
       "group": "L2E"
@@ -76,7 +76,7 @@
       "name": "L2E 8",
       "size": 4,
       "min_slices": 13,
-      "solution": "B' L' Rw' F R' F' R U' R U Rw L B",
+      "solution": "R B Rw' F R' F' R U' R U Rw B' R'",
       "source": "https://speedcubedb.com/a/5x5/L2E",
       "verified": true,
       "group": "L2E"
@@ -105,8 +105,8 @@
       "id": "4-l2e-11",
       "name": "L2E 11",
       "size": 4,
-      "min_slices": 13,
-      "solution": "D' D' Rw' F R' F' R U' R U Rw D D",
+      "min_slices": 11,
+      "solution": "F2 Rw' F R' F' R U' R U Rw F2",
       "source": "https://speedcubedb.com/a/5x5/L2E",
       "verified": true,
       "group": "L2E"
@@ -116,7 +116,7 @@
       "name": "L2E 12",
       "size": 4,
       "min_slices": 13,
-      "solution": "L U' Rw' F R' F' R U' R U Rw U L'",
+      "solution": "U' F Rw' F R' F' R U' R U Rw F' U",
       "source": "https://speedcubedb.com/a/5x5/L2E",
       "verified": true,
       "group": "L2E"

@@ -6,7 +6,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 from threading import RLock
 from uuid import uuid4
-from cube import OLL_GROUPS
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -89,7 +88,7 @@ def validate_saved_settings(payload):
         raise ValueError("Некорректное удержание Space")
     if any(item not in ("name", "slices", "shape", "solution") for item in payload.get("hidden", [])):
         raise ValueError("Некорректные настройки видимости")
-    if any(not ((type(item) is int and item > 0) or item in (*OLL_GROUPS, "L2E", "L3E", "L4E", "L2C", "Half Centers"))
+    if any(not ((type(item) is int and item > 0) or (isinstance(item, str) and 0 < len(item) <= 120))
            for item in payload.get("expanded", [])):
         raise ValueError("Некорректные категории")
     for key in ("panels", "graph"):

@@ -1,6 +1,10 @@
 import {t} from './i18n.js';
+import {questTemplates} from './quest-templates.js';
+import {ftoTemplate} from './fto-template.js';
 
 const NS = 'http://www.w3.org/2000/svg';
+const puzzleNames = {pyraminx: 'Пирамидка', megaminx: 'Мегаминкс', skewb: 'Скьюб', fto: 'FTO'};
+const puzzleTemplates = {...questTemplates, fto: ftoTemplate};
 export const colorFaces = [
   ['U','Жёлтый'], ['D','Белый'], ['R','Красный'], ['L','Оранжевый'],
   ['F','Зелёный'], ['B','Синий'],
@@ -46,6 +50,17 @@ function drawCube(target, shape, [top, front]) {
 
 export function drawShape(target, shape, palette = ['U','F']) {
   target.replaceChildren();
+  if (shape?.puzzle && Object.hasOwn(puzzleTemplates, shape.puzzle)) {
+    const svg = new DOMParser().parseFromString(puzzleTemplates[shape.puzzle], 'image/svg+xml').documentElement;
+    svg.setAttribute('class', 'cubeNet');
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', t(puzzleNames[shape.puzzle]));
+    svg.querySelectorAll('[id*="-l"][fill]').forEach((sticker, index) => {
+      sticker.setAttribute('fill', shape.stickers[index]);
+    });
+    target.append(svg);
+    return;
+  }
   if (shape?.cube) {
     drawCube(target, shape, palette);
     return;

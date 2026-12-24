@@ -479,6 +479,10 @@ async function initialize() {
       .replace('{cards}', state.catalog.cards)
       .replace('{algs}', state.catalog.source_algorithms);
     count.hidden = false;
+  } else if (count && state.catalog?.label && Number.isInteger(state.catalog.cards)) {
+    count.textContent = t('{source}: {cards} карточек')
+      .replace('{source}', state.catalog.label).replace('{cards}', state.catalog.cards);
+    count.hidden = false;
   }
   bind();
   renderSettings();

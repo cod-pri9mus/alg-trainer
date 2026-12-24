@@ -1,4 +1,8 @@
 {
+  "Скьюб": "Skewb",
+  "Пирамидка": "Pyraminx",
+  "Мегаминкс": "Megaminx",
+  "{source}: {cards} карточек": "{source}: {cards} cases",
   "Точки": "Dot",
   "Угол": "L-shape",
   "Палка": "Line",

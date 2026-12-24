@@ -6,7 +6,7 @@ from random import Random
 
 from bs4 import BeautifulSoup
 
-from cube import (apply_cube, facelets, fixed_frame, inverse_tokens, moves, oll_group, pairedness,
+from cube import (apply_cube, facelets, fixed_frame, inverse_tokens, merge_adjacent_turns, moves, oll_group, pairedness,
                   slot_moves, solved, uneven_centers)
 from cube_catalog import SLOTS
 from storage import DATA, atomic_json
@@ -61,6 +61,7 @@ def candidate(size, variants, key):
 
 
 def card(key, index, name, size, solution, source, notation=None, group=None):
+    solution = merge_adjacent_turns(solution)
     result = {"id": f"{key}-{index:02}", "name": name, "size": size, "min_slices": len(solution),
               "solution": " ".join(solution), "source": source, "verified": True}
     if notation:
@@ -96,6 +97,19 @@ def generated(key, group, size, patterns, predicate, source, *, limit=12):
         if len(cases) == limit:
             return cases
     raise ValueError(f"{key}: only {len(cases)} distinct exercise patterns")
+
+
+def last_two_centers():
+    # Retain the original distinct center layouts at their existing case numbers.
+    # Replace repeated layouts with bars and diagonals on the last two faces.
+    solutions = (
+        "U' Rw U' Rw'", "Rw2 U' Rw2", "Rw2 U Rw2", "U' Rw' U Rw",
+        "Rw U' Rw'", "Rw' U' Rw", "Rw' U2 Rw", "Rw U2 Rw'",
+        "Rw U2 Rw' U Rw U' Rw'", "U Rw2 U2 Rw2",
+        "Rw U' Rw' U2 Rw U' Rw'", "Rw2 U2 Rw2 U2 Rw2",
+    )
+    return [card("4-l2c", i, f"L2C {i}", 4, moves(solution), None, group="L2C")
+            for i, solution in enumerate(solutions, 1)]
 
 
 def half_center_cases():
@@ -143,7 +157,6 @@ def build(directory):
     }
     two_edges = imported(directory, "5x5-L2E", "5-edges", group="L2E")
     edge_source = SPEED_DB + "5x5/L2E"
-    center_source = SPEED_DB + "5x5/L2C"
     pure = moves(next(case["solution"] for case in result["4-oll-parity"] if case["name"] == "Pure"))
     result["4-oll-plus"] = []
     for index, case in enumerate(result["3-oll"], 1):
@@ -157,27 +170,29 @@ def build(directory):
                                          pure + lifted, case["source"], group=case["group"]))
     for case in result["4-oll-parity"]:
         case["group"] = "oll-cross"
-    rng = Random(479)
-    edge_pairing = moves(two_edges[0]["solution"])
-    face_turns = ("R", "R'", "U", "U'", "F", "F'", "B", "B'", "L", "L'", "D", "D'")
-
-    def edge_patterns(combined):
-        for _ in range(1500):
-            frame = tuple(rng.choices(face_turns, k=2))
-            alg = frame + edge_pairing + inverse_tokens(frame)
-            yield edge_pairing + alg if combined else alg
-
-    for key, n, count in (("4-l2e",4,2), ("4-l4e",4,4), ("5-l3e",5,3), ("5-l4e",5,4)):
-        result[key] = generated(key, f"L{count}E", n, edge_patterns(count > 2),
+    # Use distinct unpaired edge locations for the twelve drills in each 4x4 set.
+    # Each frame places a verified pairing trigger, with a second trigger for L3E/L4E.
+    frames = {
+        "4-l2e": ("", "B2", "B' L", "B L'", "R' U", "R F'", "U B'", "R B", "B' U'", "D' F", "F2", "U' F"),
+        "4-l4e": ("R U'", "U R'", "L U", "R' U", "L U'", "F' U", "U' F'", "R U", "F' U'", "U F", "U' B", "F B"),
+        "5-l3e": ("R F", "B L'", "B R'", "B2", "B' R'", "D' F'", "D' B'", "D B'", "D F", "F D'", "R' F'", "F' R"),
+        "5-l4e": ("B' U", "U' F", "F B", "U L", "B F'", "F B'", "F' U'", "L U'", "U F", "F' U", "B U'", "U R'"),
+    }
+    trigger = inverse_tokens(moves(two_edges[0]["solution"]))
+    for key, placements in frames.items():
+        n, count = int(key[0]), int(key[3])
+        setups = []
+        for text in placements:
+            frame = moves(text) if text else ()
+            solution = frame + trigger + inverse_tokens(frame)
+            if count > 2:
+                solution += trigger
+            setups.append(inverse_tokens(solution))
+        result[key] = generated(key, f"L{count}E", n, setups,
                                 lambda state: uneven_centers(n, state) == 0 and pairedness(n, state) == count,
                                 edge_source)
 
-    def center_patterns():
-        for _ in range(1200):
-            yield tuple(rng.choices(("Rw", "Rw'", "Rw2", "U", "U'", "U2"), k=7))
-
-    result["4-l2c"] = generated("4-l2c", "L2C", 4, center_patterns(),
-                                 lambda state: uneven_centers(4, state) == 2, center_source)
+    result["4-l2c"] = last_two_centers()
     result["4-half"] = half_center_cases()
     result["5-edges"] = two_edges + result.pop("5-l3e") + result.pop("5-l4e")
     return result
