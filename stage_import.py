@@ -6,7 +6,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 
 from sq1_engine import apply, format_moves, parse, step
-from stages import STAGES, stage_ready, stage_solved
+from stages import VANDENBERGH_STAGES, stage_ready, stage_solved
 from storage import DATA, atomic_json
 
 SOURCE = "https://speedcubedb.com/a/SQ1"
@@ -59,7 +59,7 @@ def main():
     cli.add_argument("html_directory", type=Path)
     options = cli.parse_args()
     databases = {stage: import_stage(stage, (options.html_directory / f"{stage}.html").read_bytes())
-                 for stage in STAGES}
+                 for stage in VANDENBERGH_STAGES}
     for stage, database in databases.items():
         atomic_json(DATA / stage / "algorithms.json", database)
         print(stage.upper(), database["report"])

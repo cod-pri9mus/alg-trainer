@@ -104,4 +104,10 @@ export function drawShape(target, shape, palette = ['U','F']) {
     figure.append(svg, caption);
     target.append(figure);
   }
+  if (shape.show_equator) {
+    const equator = document.createElement('span');
+    equator.className = 'equatorStatus';
+    equator.textContent = t(shape.flipped ? 'Экватор перевёрнут' : 'Экватор ровный');
+    target.append(equator);
+  }
 }

@@ -72,6 +72,7 @@ nav,.inline,.smallActions {display:flex;gap:.45rem;align-items:center;flex-wrap:
 .shape {display:flex;justify-content:center;gap:clamp(.75rem,3vw,2rem);align-items:center;min-height:130px}
 .shape figure {margin:0;text-align:center;color:var(--muted);font-size:.85rem}
 .shape svg {display:block;width:clamp(104px,11vw,148px);height:auto}
+.equatorStatus {max-width:9ch;color:var(--muted);font-size:.85rem;text-align:center}
 .clock {display:grid;place-items:center;min-height:125px;flex:1}
 #timer {font:650 clamp(3.5rem,8vw,7rem)/.98 Consolas,monospace;letter-spacing:-.055em;white-space:nowrap}
 #timer[data-state=HOLDING] {color:var(--red)}

@@ -57,7 +57,7 @@ The trainer runs offline after installation and listens only on `127.0.0.1`. In 
 
 ## OBL trainer
 
-Run `start.bat` and choose **Cubeshape**, **OBL**, **CO**, **EO**, **CP**, or **EP** from the drop-down at the top left. Each section keeps its own sessions, history, and settings. `start-obl.bat` opens the OBL section directly.
+Run `start.bat` and choose **Cubeshape**, **OBL**, **CO**, **EO**, **CP**, **EP**, or **PBL** from the drop-down at the top left. Each section keeps its own sessions, history, and settings. `start-obl.bat` opens the OBL section directly.
 
 All 185 cases listed by [SQ1 OBL](https://sq1obl.com/learn/cases) use the site's **Best Alg**. The catalog also preserves the published alternatives. The 186th pattern is already oriented, available as **OBL Skip**. The diagrams track each piece's color, starting from black U and white D. For each case the setup is built by reversing the published algorithm from an oriented cube state.
 
@@ -66,6 +66,10 @@ To rebuild from the saved index and case pages, run from this folder:
 ```powershell
 .\.venv\Scripts\python.exe obl_import.py obl-source-cache/index.html obl-source-cache
 ```
+
+## PBL
+
+The [HCubist PBL catalog](https://hcubist.com/learn/algorithms/square1-pbl/) contains 967 non-parity cases grouped by top-layer permutation. The trainer shows both layers with side colors and the equator state. Each listed solution brings the displayed scramble to the fully solved position.
 
 ## CO, EO, CP and EP
 

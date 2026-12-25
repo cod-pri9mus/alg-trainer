@@ -20,7 +20,7 @@ from werkzeug.serving import make_server
 from shape_solver import distances, key
 from obl import OblScrambles, colored_snapshot, oriented, pattern
 from sq1_engine import SOLVED, apply, is_cube_shape, parse
-from stages import STAGES, PermutationScrambles, stage_ready, stage_solved
+from stages import STAGES, PblScrambles, PermutationScrambles, stage_ready, stage_solved
 from statistics_service import filtered, progress, series, summary
 from storage import DATA, DEFAULTS, ROOT, TRAINING_MODES, Storage, atomic_json, now, read_json
 from training import Queue
@@ -102,6 +102,8 @@ def create_app(root=DATA, *, port=None, stop=None, obl=False, stage=None, cube_k
     db, cases = Storage(root), verified_cases(root, obl=obl, stage=stage, cube=bool(cube_key))
     if cube_key:
         queue = Queue(cube=True)
+    elif stage == "pbl":
+        queue = Queue(scrambles=PblScrambles)
     elif stage in ("cp", "ep"):
         queue = Queue(scrambles=PermutationScrambles)
     else:
@@ -118,6 +120,7 @@ def create_app(root=DATA, *, port=None, stop=None, obl=False, stage=None, cube_k
     trainers = ({key: (label, f"/{key}/") for key, label in CUBE_SETS[discipline]}
                 if cube_key else TRAINERS)
     case_ids = {case["id"] for case in cases}
+    case_groups = {case.get("group") for case in cases}
     maximum_slices = max(7, max((case["min_slices"] for case in cases), default=0))
     slice_filters = {str(i) for i in range(maximum_slices + 1)}
     lease = None
@@ -252,8 +255,7 @@ def create_app(root=DATA, *, port=None, stop=None, obl=False, stage=None, cube_k
                         all(i in ("name", "shape", "slices", "solution") for i in v))
                     or (k == "expanded" and isinstance(v, list) and
                         all((type(i) is int and i > 0) or
-                            (cube_key and isinstance(i, str) and i in
-                             {case.get("group") for case in cases}) for i in v))
+                            (isinstance(i, str) and i in case_groups) for i in v))
                     or (k == "panels" and isinstance(v, dict) and set(v) == {"cases", "history"}
                         and all(type(i) is bool for i in v.values()))
                     or (k == "graph" and isinstance(v, dict) and
